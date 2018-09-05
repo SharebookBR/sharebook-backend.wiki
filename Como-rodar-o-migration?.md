@@ -17,7 +17,7 @@ EM BAIXO: ShareBook.Repository ( na janela do powershell )
 
 ## 3 - rodar os comandos.
 
-Add-Migration IncreaseNote
+Add-Migration _NOME_SIGNIFICATIVO_
 
 Update-Database
 
