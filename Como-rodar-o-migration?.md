@@ -11,6 +11,7 @@ backend >> 3-Repository >> ShareBook.Repository >> Mapping
 ## 2 - confirmar que está rodando no projeto certo.
 
 EM CIMA: ShareBook.Api ( perto do botão 'start debugging' )
+
 EM BAIXO: ShareBook.Repository ( na janela do powershell )
 
 
