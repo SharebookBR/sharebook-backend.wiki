@@ -3,8 +3,8 @@ ROTINA DO FACILITADOR ( RASCUNHO )
 - Primeiro tente resistir a FORTE TENTAÇÃO de tentar automatizar agora. Espere que vc e os demais facilitadores tenham 5 experiencias completas. Ou seja cada um conseguiu fazer com que 5 livros sejam DOADOS E ENTREGUES.
 
 - Na planilha escolha livros que já podem ser doados. Use seu próprio critério. Não quero te influenciar, mas vc poderia levar em consideração.
-	>> quanto tempo o livro está na vitrine?
-	>> quantos interessados tem nesse livro?
+  - quanto tempo o livro está na vitrine?
+  - quantos interessados tem nesse livro?
 
 - Para cada livro, retire ele da vitrine ( visivel = false ). E envie a lista de interessados pro doador.
 
