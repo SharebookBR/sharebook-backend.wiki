@@ -10,8 +10,8 @@
 # ROTINA DO FACILITADOR
 
 - Confirme se vc tem todos os acessos necessários.
- -- Está no canal facilitadores?
- -- Está como adm na platafoma?
+-- Está no canal facilitadores?
+-- Está como adm na platafoma?
 
 - Primeiro tente resistir a FORTE TENTAÇÃO de tentar automatizar agora. Espere que vc e os demais facilitadores tenham 5 experiencias completas. Ou seja cada um conseguiu fazer com que 5 livros sejam DOADOS E ENTREGUES.
 
