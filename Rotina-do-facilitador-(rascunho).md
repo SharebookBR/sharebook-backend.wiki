@@ -23,15 +23,17 @@
 
 3. Divulgue o novo livro na FANPAGE e INSTAGRAM. Se possível mencione o doador pra engajar ele.
 
-Se possível, vá mostrando 
+4. [opcional] Se possível, vá mostrando os interessados pro doador. Pra ele ir acompanhando.
 
-- Para cada livro, retire ele da vitrine ( visivel = false ). E envie a lista de interessados pro doador.
+5. Espere por 5 dias de vitrine E pelo menos um interessado.
 
-- Ajude o doador a decidir, e informe o ganhador no sistema.
+6. Remova o livro da vitrine.
 
-- Faça contato com o doador até que ele, de fato, faça o envio pro donatário.
+7. Forneça a lista de interessados pro doador e peça pra ele escolher um ganhador. Informe no sistema.
 
-- Mantenha a planilha atualizada. :-)
+8. Informe os dados de contato e entrega do ganhador para o doador. Peça pra ele entrar em contato com o doador e dar a boa notícia. Peça para que ele orientar o ganhador a tirar uma foto e fazer um post de incentivo no linkedin, se for possível claro.
+
+9. Continue fazendo o contato com o doador, se necessário cobre mesmo, até que o livro seja realmente entregue.
 
 
 # Qual o papel de um FACILITADOR?
