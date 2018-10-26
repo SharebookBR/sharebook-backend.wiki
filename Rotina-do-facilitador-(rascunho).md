@@ -7,16 +7,23 @@
 - Na real, depois de 5 dias o livro meio que parava de ter novos interessados. Só ficava 'acumulando poeira' mesmo. 
 
 
+# PRE-REQUISITOS
+
+- Está no canal facilitadores?
+- Está como adm na platafoma?
+- Está na lista de email contato?
+- Está como adm na FANPAGE e INSTAGRAM?
+- Tenha paciência! Tente resistir a FORTE TENTAÇÃO de tentar automatizar o processo agora. Espere ter pelo menos 5 experiencias completas. Ou seja, conseguir facilitar com que 5 livros sejam DOADOS E ENTREGUES.
+
 # ROTINA DO FACILITADOR
 
-- Confirme se vc tem todos os acessos necessários.
-- - Está no canal facilitadores?
-- - Está como adm na platafoma?
-- - Está na lista de email contato?
+1. Aprove o livre.
 
-- Primeiro tente resistir a FORTE TENTAÇÃO de tentar automatizar o processo agora. Espere ter pelo menos 5 experiencias completas. Ou seja, conseguir facilitar com que 5 livros sejam DOADOS E ENTREGUES.
+2. Se apresente ao DOADOR. Informe a data que vc vai fornecer a planilha pra ele.
 
-1 - Aprove o livre.
+3. Divulgue o novo livro na FANPAGE e INSTAGRAM. Se possível mencione o doador pra engajar ele.
+
+Se possível, vá mostrando 
 
 - Para cada livro, retire ele da vitrine ( visivel = false ). E envie a lista de interessados pro doador.
 
