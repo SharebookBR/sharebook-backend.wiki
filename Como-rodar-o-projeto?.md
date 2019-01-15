@@ -12,6 +12,10 @@
 ** Sempre que criar as classes de model e map  rodar o comando:
 "Add-Migration nome-do-migration" na camada BASE do projeto  para criar o novo migration para o  banco de dados.
 
+*** Para criar um migration usando VSCode o comando deve ser executado com o terminal apontado para a pasta "ShareBook.Api" e no comando deve se adicionar "--project ../ShareBook.Repository/" conforme exemplo abaixo:
+ 
+`Macbook:ShareBook.Api usuario$ dotnet ef migrations add <NOME_DA_MIGRATION> --project ../ShareBook.Repository/`
+
 #### Como rodar os testes ?
 
 Estamos usando a biblioteca xUnit[https://github.com/xunit/xunit]. Todos os pacotes foram instalados através do NuGet. Caso necessário, efetue o comando Restore para baixar os pacotes para a sua máquina local.
