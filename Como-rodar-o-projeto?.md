@@ -1,3 +1,9 @@
+## Como rodar o projeto da forma mais simples ?
+
+Clone o projeto, abra no visual studio e execute. 
+
+Só isso. Simples assim. Já vem com tudo configurado pro ambiente de dev. 
+
 ## Como rodar o projeto no DOCKER ?
 
 Assumindo que já tenha o [Docker](https://www.docker.com) instalado na máquina, execute os procedimentos abaixo:
