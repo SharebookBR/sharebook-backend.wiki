@@ -45,20 +45,20 @@ Sempre faça pequenos processos e efetue o commit. Se você precisa criar 3 tabe
 
 2. instalar o CLI do EF
 
-```bash dotnet tool install --global dotnet-ef
+```bash
+dotnet tool install --global dotnet-ef
 ```
 
 3. abrir o console e ir pra pasta do projeto api
 
 ```bash 
-#exemplo 
 cd /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Api
 ```
 
 4. rodar migrations informando o path do projeto "ShareBook.Repository"
 
 ```bash 
-dotnet ef migrations add PasswordUpdateDate --project /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Repository
+dotnet ef migrations add PasswordUpdateDate --project /path/to/ShareBook.Repository
 ```
 
 
