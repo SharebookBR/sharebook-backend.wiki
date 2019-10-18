@@ -54,7 +54,7 @@ Sempre faça pequenos processos e efetue o commit. Se você precisa criar 3 tabe
 
 4. rodar migrations informando o path do projeto "ShareBook.Repository"
 
-`` dotnet ef migrations add PasswordUpdateDate --project /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Repository
+` dotnet ef migrations add PasswordUpdateDate --project /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Repository`
 
 
 
