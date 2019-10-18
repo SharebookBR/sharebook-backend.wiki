@@ -49,8 +49,8 @@ Sempre faça pequenos processos e efetue o commit. Se você precisa criar 3 tabe
 
 3. abrir o console e ir pra pasta do projeto api
 
-`` #exemplo 
-`` cd /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Api
+```bash #exemplo 
+cd /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Api```
 
 4. rodar migrations informando o path do projeto "ShareBook.Repository"
 
