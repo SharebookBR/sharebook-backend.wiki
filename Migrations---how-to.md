@@ -52,7 +52,7 @@ dotnet tool install --global dotnet-ef
 3. abrir o console e ir pra pasta do projeto api
 
 ```bash 
-cd /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Api
+cd /path/to/ShareBook.Api
 ```
 
 4. rodar migrations informando o path do projeto "ShareBook.Repository"
