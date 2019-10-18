@@ -36,3 +36,25 @@ No projeto Sharebook.Api, abre o arquivo **appSettings.Development.json** e conf
 ## ATENÇÃO
 
 Sempre faça pequenos processos e efetue o commit. Se você precisa criar 3 tabelas, faça o processo de uma e efetue o commit. Depois vá para a próxima.
+
+
+***
+## COMO RODAR MIGRATIONS NO MAC?
+
+1. instalar o SDK .net 2.2
+
+2. instalar o CLI do EF
+`` dotnet tool install --global dotnet-ef
+
+3. abrir o console e ir pra pasta do projeto api
+`` #exemplo 
+`` cd /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Api
+
+4. rodar migrations informando o path do projeto "ShareBook.Repository"
+`` dotnet ef migrations add PasswordUpdateDate --project /Users/raffa/Documents/REPOSITORIOS/SHAREBOOK/sharebook-backend/ShareBook/ShareBook.Repository
+
+
+
+
+
+
