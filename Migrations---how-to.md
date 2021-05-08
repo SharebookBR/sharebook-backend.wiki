@@ -39,9 +39,9 @@ Sempre faça pequenos processos e efetue o commit. Se você precisa criar 3 tabe
 
 
 ***
-## COMO RODAR MIGRATIONS NO MAC?
+## COMO RODAR MIGRATIONS NO MAC OU LINUX?
 
-1. instalar o SDK .net 2.2
+1. instalar o SDK .net 5
 
 2. instalar o CLI do EF
 
