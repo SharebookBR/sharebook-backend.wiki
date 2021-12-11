@@ -1,7 +1,7 @@
 #### Tecnologias usadas no projeto
 
-- Visual Studio 2019.
-- ASP.NET CORE 3.1.
+- Visual Studio 2022.
+- .Net 6
 - C#.
 - SQL SERVER.
 - SWAGGER.
