@@ -1,3 +1,5 @@
+Bem vindo! Sharebook é o app livre e gratuito para doação de livros.
+
 #### Tecnologias usadas no projeto
 
 - Visual Studio 2022.
